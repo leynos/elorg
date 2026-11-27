@@ -1,0 +1,12 @@
+[package]
+name = "elorg"
+version = "0.1.0"
+edition = "2024"
+license = "ISC"
+description = "ELORG☆POP! — A Compile / Aiky style falling-block puzzle game with cute anime aesthetics and Soviet PDP-11 clone lore, built with pixels"
+
+[dependencies]
+pixels = "0.17"
+winit = "0.30"
+image = { version = "0.25", default-features = false, features = ["png"] }
+rand = "0.9"
