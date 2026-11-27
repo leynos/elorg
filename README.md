@@ -1,4 +1,4 @@
-# ELORG☆POP! ~Elektronika Q-Bus Fever~
+# ELORG☆POP! \~Elektronika Q-Bus Fever\~
 
 > **Note:** This project is a demonstration of **Gemini Neon**.  
 > "Elorg" is not a registered trademark of The Tetris Company (but probably should be).
@@ -39,7 +39,7 @@ cargo run -- --render-preview ./previews
 | Rotate CCW | `Z` or `Q` | `Q` or `Z` | `,` or `N` |
 | Pause / Restart | `Esc` or `P` / `R` | `Esc` or `P` / `R` | `Esc` or `P` / `R` |
 
-## License
+## Licence
 
-Licensed under the [ISC License](LICENSE).
+Licenced under the [ISC Licence](LICENSE).
 
